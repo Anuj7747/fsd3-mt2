@@ -3,7 +3,7 @@ services:
     name: campus-lost-found-2500320100243
     runtime: node
     plan: free
-    buildCommand: npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend
+    buildCommand: npm install --prefix backend && npm install --prefix frontend --include=dev && npm run build --prefix frontend
     startCommand: npm start --prefix backend
     healthCheckPath: /api/health
     envVars:

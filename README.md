@@ -55,7 +55,7 @@ The root `render.yaml` defines one Node web service. It builds the Vite app, sta
 2. Create a MongoDB Atlas cluster and a dedicated database user with only the permissions the app needs. In Atlas Network Access, allow the outbound IP ranges listed for the Render service; avoid `0.0.0.0/0` unless you knowingly accept access from any IP. Use a strong database password and never put the URI in GitHub.
 3. In Atlas, copy the application connection string. Replace its username/password placeholders and URL-encode any special characters in the password.
 4. In Render, choose **New → Blueprint**, connect the GitHub repository, and let Render read `render.yaml`.
-5. When prompted, enter `MONGODB_URI`. The database name and student footer details are configured in `render.yaml` (`CampusLostFoundDB`, Anujkumar Kushwaha, roll number `2500320100243`).
+5. When prompted, enter `MONGODB_URI`. The database name and student footer details are configured in `render.yaml` (`CampusLostFoundDB`, Anuj Kumar Kushwaha, roll number `2500320100243`).
 6. Create the Blueprint. Wait for the build and deploy to finish, then open the Render service URL.
 7. Verify `https://<your-render-service>.onrender.com/api/health` returns `{"status":"ok","database":"connected"}`. Submit a test report and check the dashboard.
 

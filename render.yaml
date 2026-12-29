@@ -14,6 +14,6 @@ services:
       - key: MONGODB_DB_NAME
         value: CampusLostFoundDB
       - key: VITE_STUDENT_NAME
-        value: Anujkumar Kushwaha
+        value: Anuj Kumar Kushwaha
       - key: VITE_STUDENT_ROLL_NUMBER
         value: "2500320100243"

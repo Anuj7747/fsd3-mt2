@@ -4,8 +4,8 @@ import Dashboard from "./pages/Dashboard.jsx";
 import ItemDetails from "./pages/ItemDetails.jsx";
 import ReportItem from "./pages/ReportItem.jsx";
 
-const studentName = import.meta.env.VITE_STUDENT_NAME || "Student Name";
-const rollNumber = import.meta.env.VITE_STUDENT_ROLL_NUMBER || "Roll Number";
+const studentName = import.meta.env.VITE_STUDENT_NAME || "Anujkumar Kushwaha";
+const rollNumber = import.meta.env.VITE_STUDENT_ROLL_NUMBER || "2500320100243";
 
 function App() {
   return (

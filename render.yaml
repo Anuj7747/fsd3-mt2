@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: fsd3-mt2
+    runtime: node
+    plan: free
+    buildCommand: npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend
+    startCommand: npm start --prefix backend
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DB_NAME
+        value: CampusLostFoundDB
+      - key: VITE_STUDENT_NAME
+        sync: false
+      - key: VITE_STUDENT_ROLL_NUMBER
+        sync: false
